@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "title": "姑苏·一眼千年",
+  "subtitle": "SUZHOU · A GLIMPSE THROUGH TIME",
+  "video": {
+    "width": 2160,
+    "height": 1080,
+    "displayAspect": "18:9",
+    "sampleAspect": "1:1",
+    "fps": 60,
+    "durationSeconds": 15,
+    "frameCount": 900,
+    "firstFrame": 0,
+    "lastFrame": 899,
+    "endFrameExclusive": 900
+  },
+  "audio": {
+    "bpm": 120,
+    "sampleRate": 48000,
+    "channelCount": 2,
+    "sampleFrames": 720000,
+    "samplesPerVideoFrame": 800,
+    "beatIntervalFrames": 30,
+    "firstBeatAtFrame": 0,
+    "beatFrames": [
+      0,
+      30,
+      60,
+      90,
+      120,
+      150,
+      180,
+      210,
+      240,
+      270,
+      300,
+      330,
+      360,
+      390,
+      420,
+      450,
+      480,
+      510,
+      540,
+      570,
+      600,
+      630,
+      660,
+      690,
+      720,
+      750,
+      780,
+      810,
+      840,
+      870
+    ],
+    "primaryAccentFrames": [
+      120,
+      300,
+      450,
+      540,
+      600,
+      750
+    ],
+    "defaultGuide": "audio/guide-score.wav"
+  },
+  "phases": [
+    {
+      "id": "pingjiang",
+      "startFrame": 0,
+      "endFrameExclusive": 300,
+      "anchors": [
+        "P"
+      ],
+      "effect": "水巷贴水固定拱桥投影的向前推拉变焦"
+    },
+    {
+      "id": "xiangmen",
+      "startFrame": 300,
+      "endFrameExclusive": 600,
+      "anchors": [
+        "X"
+      ],
+      "effect": "城内先远后近、反向推拉变焦和陆门穿越"
+    },
+    {
+      "id": "jinji",
+      "startFrame": 600,
+      "endFrameExclusive": 900,
+      "anchors": [
+        "G",
+        "L"
+      ],
+      "effect": "跨城、轴向带侧移揭示、绕塔上湖回望"
+    }
+  ],
+  "events": [
+    {
+      "id": "opening",
+      "frame": 0,
+      "seconds": 0,
+      "sampleIndex": 0,
+      "description": "起音，桥、水面和粉墙在长焦里对齐"
+    },
+    {
+      "id": "pingjiang-reveal",
+      "frame": 120,
+      "seconds": 2,
+      "sampleIndex": 96000,
+      "description": "第一强弹拨和水巷展开"
+    },
+    {
+      "id": "xiangmen-approach",
+      "frame": 300,
+      "seconds": 5,
+      "sampleIndex": 240000,
+      "description": "低音落点，相门远景稳定可读"
+    },
+    {
+      "id": "xiangmen-compression",
+      "frame": 450,
+      "seconds": 7.5,
+      "sampleIndex": 360000,
+      "description": "低鼓与背景压缩最明显的构图"
+    },
+    {
+      "id": "xiangmen-portal",
+      "frame": 540,
+      "seconds": 9,
+      "sampleIndex": 432000,
+      "description": "短促音色收束，陆门洞内的实际穿越"
+    },
+    {
+      "id": "cross-city-release",
+      "frame": 600,
+      "seconds": 10,
+      "sampleIndex": 480000,
+      "description": "启动近现代层次，越过护城河后的跨城段"
+    },
+    {
+      "id": "orient-reveal",
+      "frame": 750,
+      "seconds": 12.5,
+      "sampleIndex": 600000,
+      "description": "电子低音和宽和声，双塔拱框完成展开"
+    },
+    {
+      "id": "title-in",
+      "frame": 810,
+      "seconds": 13.5,
+      "sampleIndex": 648000,
+      "description": "片名和地图署名渐显"
+    },
+    {
+      "id": "lake-coda",
+      "frame": 840,
+      "seconds": 14,
+      "sampleIndex": 672000,
+      "description": "金鸡湖上持续运动，和声留尾"
+    }
+  ],
+  "overlays": {
+    "title": {
+      "fadeInStartFrame": 810,
+      "fullOpacityFrame": 828,
+      "endFrameExclusive": 900
+    },
+    "osmCredit": {
+      "startFrame": 810,
+      "endFrameExclusive": 900,
+      "text": "© OpenStreetMap contributors",
+      "url": "https://www.openstreetmap.org/copyright"
+    }
+  },
+  "fixedFramingIntervals": [
+    {
+      "anchor": "P",
+      "startFrame": 90,
+      "endFrameInclusive": 120,
+      "halfViewHeightMeters": 3.2,
+      "primaryScreenMeasure": "主桥上可连续追踪的两点"
+    },
+    {
+      "anchor": "X",
+      "startFrame": 420,
+      "endFrameInclusive": 450,
+      "halfViewHeightMeters": 16,
+      "primaryScreenMeasure": "城楼屋顶至墙基可见投影"
+    }
+  ],
+  "seedKeysDescription": "以 data/anchors.geojson 的坐标投影到米制世界后再叠加 ENU 偏移。高度相对 anchor 记录的局部基准。机位、目标高和 FOV 只是草模种子，沿水槽、实景和净空复核后优化。f515–f555 目标应设为经核验的门洞通道方向，不可从望相门锚点直接插值。各区首尾之间仍由同一连续轨迹衔接。",
+  "cameraKeys": [
+    {
+      "frame": 0,
+      "anchor": "P",
+      "offsetENU_m": [
+        22.5,
+        -110,
+        1.04
+      ],
+      "aimAnchor": "P",
+      "aimUpM": 1.85,
+      "aimEastOffsetM": -1.8,
+      "fovDeg": 3.35,
+      "note": "开场在水面南侧，先沿河慢进"
+    },
+    {
+      "frame": 90,
+      "anchor": "P",
+      "offsetENU_m": [
+        18,
+        -98,
+        1.1
+      ],
+      "aimAnchor": "P",
+      "aimUpM": 1.85,
+      "aimEastOffsetM": -1.8,
+      "fovDeg": 3.66,
+      "note": "固定拱顶尺寸段起点"
+    },
+    {
+      "frame": 120,
+      "anchor": "P",
+      "offsetENU_m": [
+        -1.8,
+        -11.7,
+        1.65
+      ],
+      "aimAnchor": "P",
+      "aimUpM": 1.85,
+      "aimEastOffsetM": -1.8,
+      "fovDeg": 29.85,
+      "note": "贴水展开收束"
+    },
+    {
+      "frame": 145,
+      "anchor": "P",
+      "offsetENU_m": [
+        9,
+        -7,
+        11
+      ],
+      "aimAnchor": "P",
+      "aimUpM": 4,
+      "fovDeg": 39,
+      "note": "由水巷抬升，清避桥面和屋檐"
+    },
+    {
+      "frame": 210,
+      "anchor": "P",
+      "offsetENU_m": [
+        224,
+        -96,
+        72
+      ],
+      "aimAnchor": "X",
+      "aimUpM": 12,
+      "fovDeg": 34,
+      "note": "屋檐间过渡，目标逐步切换为相门"
+    },
+    {
+      "frame": 270,
+      "anchor": "X",
+      "offsetENU_m": [
+        -346,
+        -70,
+        92
+      ],
+      "aimAnchor": "X",
+      "aimUpM": 12,
+      "fovDeg": 16,
+      "note": "在城内侧上空斜向接近"
+    },
+    {
+      "frame": 300,
+      "anchor": "X",
+      "offsetENU_m": [
+        -222,
+        -55,
+        28
+      ],
+      "aimAnchor": "X",
+      "aimUpM": 12,
+      "fovDeg": 8.2,
+      "note": "相门远景落点"
+    },
+    {
+      "frame": 375,
+      "anchor": "X",
+      "offsetENU_m": [
+        -99,
+        -22,
+        14
+      ],
+      "aimAnchor": "X",
+      "aimUpM": 12,
+      "fovDeg": 22,
+      "note": "读取重檐、墙体与城内侧"
+    },
+    {
+      "frame": 420,
+      "anchor": "X",
+      "offsetENU_m": [
+        -55,
+        -14,
+        9
+      ],
+      "aimAnchor": "X",
+      "aimUpM": 11.8,
+      "fovDeg": 31.5,
+      "note": "开始后退、收窄视场"
+    },
+    {
+      "frame": 450,
+      "anchor": "X",
+      "offsetENU_m": [
+        -122,
+        -31,
+        13
+      ],
+      "aimAnchor": "X",
+      "aimUpM": 11.8,
+      "fovDeg": 14.5,
+      "note": "背景压向城楼，前进方向在邻域平顺接回"
+    },
+    {
+      "frame": 480,
+      "anchor": "X",
+      "offsetENU_m": [
+        -56,
+        -14,
+        7.4
+      ],
+      "aimAnchor": "X",
+      "aimUpM": 5,
+      "fovDeg": 29,
+      "note": "向陆门洞下行"
+    },
+    {
+      "frame": 515,
+      "anchor": "X",
+      "offsetENU_m": [
+        -13,
+        -3.3,
+        2.8
+      ],
+      "aimAnchor": "X",
+      "aimUpM": 2.8,
+      "fovDeg": 44,
+      "note": "接入实测通道轴，目标盯门外出口",
+      "aimMode": "verifiedPortalForward"
+    },
+    {
+      "frame": 540,
+      "anchor": "X",
+      "offsetENU_m": [
+        0,
+        0,
+        2.6
+      ],
+      "aimAnchor": "X",
+      "aimUpM": 3,
+      "fovDeg": 50,
+      "note": "经证据确认的门洞中段。目标向东前视",
+      "aimMode": "verifiedPortalForward"
+    },
+    {
+      "frame": 555,
+      "anchor": "X",
+      "offsetENU_m": [
+        31,
+        8,
+        8
+      ],
+      "aimAnchor": "X",
+      "aimUpM": 8,
+      "fovDeg": 47,
+      "note": "保持向东前视，出拱后连续爬升",
+      "aimMode": "verifiedPortalForward"
+    },
+    {
+      "frame": 600,
+      "anchor": "X",
+      "offsetENU_m": [
+        139,
+        35,
+        85
+      ],
+      "aimAnchor": "G",
+      "aimUpM": 150,
+      "fovDeg": 32,
+      "note": "越过护城河，向东方之门跨城推进"
+    },
+    {
+      "frame": 633,
+      "anchor": "X",
+      "offsetENU_m": [
+        650,
+        141,
+        180
+      ],
+      "aimAnchor": "G",
+      "aimUpM": 150,
+      "fovDeg": 26,
+      "note": "保留路、河与现代楼群连续视差"
+    },
+    {
+      "frame": 690,
+      "anchor": "X",
+      "offsetENU_m": [
+        1550,
+        360,
+        200
+      ],
+      "aimAnchor": "G",
+      "aimUpM": 150,
+      "fovDeg": 20,
+      "note": "向东偏北，提前露出湖西地标"
+    },
+    {
+      "frame": 720,
+      "anchor": "G",
+      "offsetENU_m": [
+        -1475,
+        -83,
+        165
+      ],
+      "aimAnchor": "G",
+      "aimUpM": 150,
+      "fovDeg": 16,
+      "note": "从西侧远距辨出双塔与门洞"
+    },
+    {
+      "frame": 750,
+      "anchor": "G",
+      "offsetENU_m": [
+        -405,
+        27,
+        149
+      ],
+      "aimAnchor": "G",
+      "aimUpM": 152,
+      "fovDeg": 50,
+      "note": "强拍上门洞和近塔腿侧移展开"
+    },
+    {
+      "frame": 772,
+      "anchor": "G",
+      "offsetENU_m": [
+        -128,
+        228,
+        176
+      ],
+      "aimAnchor": "G",
+      "aimUpM": 149,
+      "fovDeg": 55,
+      "note": "清避北侧建筑并沿塔外弧走"
+    },
+    {
+      "frame": 797,
+      "anchor": "G",
+      "offsetENU_m": [
+        179,
+        240,
+        165
+      ],
+      "aimAnchor": "G",
+      "aimUpM": 124,
+      "fovDeg": 55,
+      "note": "视线开始回望湖西，穿过滨水上空"
+    },
+    {
+      "frame": 810,
+      "anchor": "G",
+      "offsetENU_m": [
+        450,
+        213,
+        133
+      ],
+      "aimAnchor": "G",
+      "aimUpM": 119,
+      "fovDeg": 48,
+      "note": "进入湖面构图，及时显露岸线"
+    },
+    {
+      "frame": 840,
+      "anchor": "G",
+      "offsetENU_m": [
+        515,
+        151,
+        115
+      ],
+      "aimAnchor": "G",
+      "aimUpM": 119,
+      "fovDeg": 44,
+      "note": "片名、署名与倒影清晰"
+    },
+    {
+      "frame": 899,
+      "anchor": "G",
+      "offsetENU_m": [
+        630,
+        78,
+        91
+      ],
+      "aimAnchor": "G",
+      "aimUpM": 122,
+      "fovDeg": 40,
+      "note": "继续东移并微降，片尾保持运动"
+    }
+  ],
+  "inspectionFrames": [
+    0,
+    30,
+    90,
+    120,
+    145,
+    210,
+    300,
+    375,
+    420,
+    450,
+    480,
+    515,
+    540,
+    555,
+    600,
+    633,
+    690,
+    720,
+    750,
+    772,
+    780,
+    797,
+    810,
+    828,
+    840,
+    899
+  ]
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "P1",
+    "subject": "平江路",
+    "license": "reference-only",
+    "status": "PAGE_OK 200 (13992B head)",
+    "local": null
+  },
+  {
+    "id": "P2",
+    "subject": "平江路",
+    "license": "reference-only",
+    "status": "OK 200 (54800B image/jpeg)",
+    "local": "D:\\antigravity\\Suzhou-Codex-Kit\\work\\reference\\P2.jpg"
+  },
+  {
+    "id": "P3",
+    "subject": "平江路",
+    "license": "reference-only",
+    "status": "PAGE_OK 200 (10165B head)",
+    "local": null
+  },
+  {
+    "id": "P4",
+    "subject": "平江路",
+    "license": "reference-only",
+    "status": "PAGE_OK 200 (24330B head)",
+    "local": null
+  },
+  {
+    "id": "X1",
+    "subject": "相门",
+    "license": "reference-only",
+    "status": "OK 200 (1074629B image/png)",
+    "local": "D:\\antigravity\\Suzhou-Codex-Kit\\work\\reference\\X1.png"
+  },
+  {
+    "id": "X2",
+    "subject": "相门",
+    "license": "reference-only",
+    "status": "OK 200 (331312B image/jpeg)",
+    "local": "D:\\antigravity\\Suzhou-Codex-Kit\\work\\reference\\X2.jpeg"
+  },
+  {
+    "id": "X3",
+    "subject": "相门",
+    "license": "reference-only",
+    "status": "PAGE_OK 200 (29540B head)",
+    "local": null
+  },
+  {
+    "id": "X4",
+    "subject": "相门",
+    "license": "CC BY-SA 4.0",
+    "status": "OK 200 (170927B image/jpeg)",
+    "local": "D:\\antigravity\\Suzhou-Codex-Kit\\work\\reference\\X4.jpg"
+  },
+  {
+    "id": "G1",
+    "subject": "东方之门与金鸡湖",
+    "license": "CC0 1.0",
+    "status": "OK 200 (299526B image/jpeg)",
+    "local": "D:\\antigravity\\Suzhou-Codex-Kit\\work\\reference\\G1.jpg"
+  },
+  {
+    "id": "G2",
+    "subject": "东方之门与金鸡湖",
+    "license": "CC0 1.0",
+    "status": "OK 200 (270156B image/jpeg)",
+    "local": "D:\\antigravity\\Suzhou-Codex-Kit\\work\\reference\\G2.jpg"
+  },
+  {
+    "id": "G3",
+    "subject": "东方之门与金鸡湖",
+    "license": "CC0 1.0",
+    "status": "OK 200 (282940B image/jpeg)",
+    "local": "D:\\antigravity\\Suzhou-Codex-Kit\\work\\reference\\G3.jpg"
+  },
+  {
+    "id": "G4",
+    "subject": "东方之门与金鸡湖",
+    "license": "reference-only",
+    "status": "OK 200 (92629B image/jpeg)",
+    "local": "D:\\antigravity\\Suzhou-Codex-Kit\\work\\reference\\G4.jpg"
+  },
+  {
+    "id": "G5",
+    "subject": "东方之门与金鸡湖",
+    "license": "reference-only",
+    "status": "PAGE_OK 200 (18687B head)",
+    "local": null
+  }
+]

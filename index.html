@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>姑苏·一眼千年 · SUZHOU · A GLIMPSE THROUGH TIME</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #101826;
+      overflow: hidden;
+    }
+    #frame {
+      position: relative;
+      width: 2160px;
+      height: 1080px;
+      overflow: hidden;
+      background: #101826;
+    }
+    canvas#gl {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./node_modules/three/build/three.module.js",
+        "three/addons/": "./node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="frame">
+    <canvas id="gl" width="2160" height="1080"></canvas>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

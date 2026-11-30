@@ -1,0 +1,92 @@
+{
+  "type": "FeatureCollection",
+  "name": "Suzhou One Glance / scene anchors",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "https://www.openstreetmap.org/copyright",
+  "reviewedOn": "2026-11-28",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "P",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.62870675,
+          31.31938965
+        ]
+      },
+      "properties": {
+        "subject": "胡相思桥（胡厢使桥）",
+        "basis": "地图步行桥中段两端点的算术平均。桥名由地方志、跨主河的位置与邻近胡厢使巷共同对照。微调以真实桥体中线为准。",
+        "osm": [
+          "https://www.openstreetmap.org/way/441761566",
+          "https://www.openstreetmap.org/way/525823910",
+          "https://www.openstreetmap.org/way/441761562"
+        ],
+        "verticalDatum": "平江河水面"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "X",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6364609,
+          31.3136086
+        ]
+      },
+      "properties": {
+        "subject": "相门城楼（陆门洞复核基准）",
+        "basis": "OSM historic=city_gate 节点。节点用于定位，洞心、地坪和通道朝向须从几何和实景另测。",
+        "osm": [
+          "https://www.openstreetmap.org/node/8034431020",
+          "https://www.openstreetmap.org/way/502015156",
+          "https://www.openstreetmap.org/way/529003259"
+        ],
+        "verticalDatum": "陆门经过点的地面"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "G",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.674740775,
+          31.31889075
+        ]
+      },
+      "properties": {
+        "subject": "东方之门（拱框平面中心估算）",
+        "basis": "由连拱图元四个角点取平均，作为双塔组合的视线锚点。建筑各部位用真实 building:part 对齐。",
+        "osm": [
+          "https://www.openstreetmap.org/way/933819302",
+          "https://www.openstreetmap.org/way/933819303",
+          "https://www.openstreetmap.org/way/933819304",
+          "https://www.openstreetmap.org/way/933819305"
+        ],
+        "verticalDatum": "东方之门基座附近地坪"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "L",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.681,
+          31.3193
+        ]
+      },
+      "properties": {
+        "subject": "金鸡湖西岸外的构图中心",
+        "basis": "镜头设计的暂定湖上取景点。导入金鸡湖面后复核落水范围与疏挖、岸线。它不对应一个 OSM POI。",
+        "osm": [
+          "https://www.openstreetmap.org/relation/6819705"
+        ],
+        "verticalDatum": "金鸡湖水面"
+      }
+    }
+  ]
+}

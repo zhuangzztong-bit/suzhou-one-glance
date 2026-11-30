@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/dotslashsimran/simcraft.git",
+  "commit": "58224d131814572224537fb516b8c5d33dd5fa67",
+  "path": "skills/video/perspective-illusion",
+  "dependencies": {
+    "three": "0.170.0",
+    "playwright": "1.60.0"
+  },
+  "sha256": {
+    "SKILL.md": "ae06aa874c8d8f34f312becefec06f09ce434c37ee2ad22ae60260fd035b3f7b",
+    "reference.md": "103406a2984803a86786c4730c900117cc1bb025b5599f126471c3c08dd050e9",
+    "templates/scramble_night.html": "85fa427c79f4c4f4a0d62dd010c7ac255ddebce0372cf66592d6f98e48ea92f4",
+    "templates/street_plus.html": "44253e5930b08f31effe079ce82c3f608448b858c6c90abb5b93e3b1b2b10e43",
+    "templates/render_fast.mjs": "7eb2171ad8f94a150d0eb4a6490aa275fdcde650a2111f4a960ddeceea571d19",
+    "scripts/blink_map.py": "1e9cca66a60b5be3be9af4929fe02538adb6ebf2a5c50fa8b850338bb27c8c9a",
+    "LICENSE": "e3ac5fbcb1d1f78a9c3a86907753f949625fdd590546c388f441787a3344ca81"
+  }
+}

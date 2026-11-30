@@ -1,0 +1,125 @@
+{
+  "checkedAt": "2026-11-28T13:01:17.423Z",
+  "checks": {
+    "png_frames_900": {
+      "status": "PASS",
+      "count": 900,
+      "width": 2160,
+      "height": 1080
+    },
+    "mp4_probe": {
+      "status": "PASS",
+      "bytes": 35902180,
+      "video": {
+        "codec": "h264",
+        "width": 2160,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "sar": "1:1",
+        "dar": "2:1",
+        "fps": "60/1",
+        "nb_read_frames": 900,
+        "duration": 15,
+        "color_space": "bt709",
+        "color_range": "tv"
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration": 15
+      }
+    },
+    "mp4_pts": {
+      "status": "PASS",
+      "count": 900,
+      "firstPts": 0,
+      "lastPts": 14.983333,
+      "maxErrSec": 0
+    },
+    "mp4_full_decode": {
+      "status": "PASS",
+      "ok": true
+    },
+    "mp4_freeze_black": {
+      "status": "PASS",
+      "freezeHits": 0,
+      "blackHits": 0
+    },
+    "camera_metrics": {
+      "status": "PASS",
+      "sweep240Hz": {
+        "samples": 3597,
+        "sphereRadiusM": 0.45,
+        "minClearanceM": 1.15,
+        "minSample": {
+          "frame": 0,
+          "clearanceM": 1.15,
+          "nearestId": "ground_or_water",
+          "pos": [
+            -565.59,
+            1.15,
+            -500.45
+          ]
+        },
+        "violationCount": 0,
+        "violations": []
+      },
+      "perspectiveMetrics": {
+        "pingjiang_f90_f120": {
+          "archWidthPx90": 712.4,
+          "archWidthPx120": 727.62,
+          "subjectRelChange": 0.0214,
+          "fgSpreadRatio": 1.804
+        },
+        "xiangmen_f420_f450": {
+          "towerHeightPx420": 778.4,
+          "towerHeightPx450": 779.65,
+          "subjectRelChange": 0.0016,
+          "bgCompressionRatio": 1.718
+        },
+        "jinji_f720_f750_f772": {
+          "parallaxShiftFraction720to750": 0.0801,
+          "parallaxShiftFraction750to772": 0.7193
+        }
+      },
+      "portalRoute": "verified_land_gate_tunnel"
+    },
+    "audio_wav": {
+      "status": "PASS",
+      "sampleFrames": 720000,
+      "sampleRate": 48000,
+      "channels": 2,
+      "sampleWidth": 2,
+      "peak": 0.84,
+      "endZero": true,
+      "beatRatios": [
+        5.93,
+        8.28,
+        6.4,
+        15.83,
+        6.26,
+        3.51
+      ]
+    },
+    "repro_3frames": {
+      "status": "PASS",
+      "frame_0000": {
+        "exactBytes": true,
+        "ssim": 1,
+        "psnr": "inf"
+      },
+      "frame_0450": {
+        "exactBytes": true,
+        "ssim": 1,
+        "psnr": "inf"
+      },
+      "frame_0840": {
+        "exactBytes": true,
+        "ssim": 1,
+        "psnr": "inf"
+      }
+    }
+  },
+  "passedAll": true
+}

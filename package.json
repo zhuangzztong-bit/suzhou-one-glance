@@ -1,0 +1,21 @@
+{
+  "name": "suzhou-one-glance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "《姑苏·一眼千年》Three.js 15s 2160x1080 60fps one-shot art film",
+  "scripts": {
+    "dev": "node ./tools/devServer.mjs",
+    "score": "python -B ./scripts/render_score.py output/score.wav",
+    "stills": "node ./tools/render.mjs --mode=stills",
+    "preview": "node ./tools/render.mjs --mode=preview",
+    "render": "node ./tools/render.mjs --mode=full",
+    "check": "node ./tools/check.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "playwright": "1.60.0"
+  }
+}
